@@ -8,7 +8,7 @@ This repository aggregates several Zcash-related projects as git subtrees for dy
 |-----------|----------|--------|
 | `zaino/` | [zingolabs/zaino](https://github.com/zingolabs/zaino) | `dev` |
 | `zips/` | [zcash/zips](https://github.com/zcash/zips) | `main` |
-| `fee-calculator/` | [ShieldedLabs/fee-playground](https://github.com/ShieldedLabs/fee-playground) | `main` |
+| [`fee-calculator/`](fee-calculator/README.md) | `ShieldedLabs/fee-playground` | `main` |
 
 ## Subtree Commands
 
